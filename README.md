@@ -1,6 +1,6 @@
 # Hobby Report: From a Simple API Script to an Automated Data Ecosystem
 
-## 1. Introduction: The Spark
+## 1. Introduction
 
 My coding journey began in 2022 after watching a YouTube Short demonstrating how to fetch real-time coordinates from the International Space Station (ISS) API using Python. What started as copying a basic script quickly turned into a curiosity-driven hobby. 
 
